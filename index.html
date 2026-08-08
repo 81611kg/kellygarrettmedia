@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelly Garrett</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    body{background:#000;font-family:'Montserrat',sans-serif;color:#fff}
+    .logo-section{display:flex;justify-content:center;padding:56px 20px 0}
+    .logo-wrap{width:90vw;max-width:900px}
+    .logo-wrap img{width:100%;height:auto;display:block}
+    .products{max-width:1200px;margin:48px auto 100px;padding:0 28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:48px 32px}
+    .product-card{display:flex;flex-direction:column}
+    .product-thumb{width:100%;aspect-ratio:1;background:#141414;border:1px solid #1e1e1e;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .product-thumb img{width:100%;height:100%;object-fit:cover}
+    .product-thumb-empty{color:#282828;font-size:9px;letter-spacing:0.4em;text-transform:uppercase}
+    .product-meta{padding:16px 0 0}
+    .product-title{font-size:12px;font-weight:300;letter-spacing:0.08em;line-height:1.6;color:#ccc;margin-bottom:6px;text-transform:lowercase}
+    .product-price{font-size:12px;font-weight:200;color:#555;letter-spacing:0.06em;margin-bottom:14px}
+    .product-buy{display:inline-block;font-size:9px;font-weight:300;letter-spacing:0.4em;text-transform:uppercase;color:#fff;text-decoration:none;border-bottom:1px solid #2a2a2a;padding-bottom:3px;transition:border-color .25s}
+    .product-buy:hover{border-color:#888}
+    .no-products{grid-column:1/-1;text-align:center;color:#2a2a2a;font-size:10px;letter-spacing:0.35em;text-transform:uppercase;padding:80px 0}
+  </style>
+</head>
+<body>
+
+  <!--
+    The lockup below already reads "Shop." above "Kelly Garrett", so the old
+    separate .shop-heading element is gone.
+
+    To use the flat vector version instead of the glossy one, upload
+    kelly-garrett-logo-white.svg alongside this file and change src to
+    "kelly-garrett-logo-white.svg". Both look correct on a pure-black page.
+  -->
+  <div class="logo-section">
+    <div class="logo-wrap">
+      <img src="https://cdn.shopify.com/s/files/1/0824/0001/8686/files/IMG_6867.jpg"
+           alt="Shop. Kelly Garrett" />
+    </div>
+  </div>
+
+  <div class="products" id="products">
+    <div class="no-products">loading</div>
+  </div>
+
+<script>
+  const STORE = 'https://jxkjvv-hv.myshopify.com';
+  const grid = document.getElementById('products');
+
+  const money = v => '$' + Number(v).toLocaleString('en-US', {
+    minimumFractionDigits: 0, maximumFractionDigits: 2
+  });
+
+  fetch(STORE + '/products.json?limit=250')
+    .then(r => r.json())
+    .then(data => {
+      const items = (data.products || []).filter(p => p.variants && p.variants.length);
+      if (!items.length) { grid.innerHTML = '<div class="no-products">coming soon</div>'; return; }
+
+      grid.innerHTML = items.map(p => {
+        const img = p.images && p.images[0] ? p.images[0].src : null;
+        const price = p.variants[0].price;
+        const url = STORE + '/products/' + p.handle;
+        return '<div class="product-card">'
+          + '<div class="product-thumb">'
+          + (img ? '<img src="' + img + '" alt="' + p.title.replace(/"/g, '&quot;') + '" loading="lazy">'
+                 : '<span class="product-thumb-empty">image coming</span>')
+          + '</div>'
+          + '<div class="product-meta">'
+          + '<div class="product-title">' + p.title + '</div>'
+          + '<div class="product-price">' + money(price) + '</div>'
+          + '<a class="product-buy" href="' + url + '">purchase &rarr;</a>'
+          + '</div></div>';
+      }).join('');
+    })
+    .catch(() => { grid.innerHTML = '<div class="no-products">coming soon</div>'; });
+</script>
+
+</body>
+</html>
