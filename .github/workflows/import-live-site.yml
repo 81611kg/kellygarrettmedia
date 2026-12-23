@@ -1,0 +1,38 @@
+name: Copy live site into repo (one time)
+on:
+  push:
+    branches: [import-live-site]
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download every file the live site serves
+        run: |
+          set -e
+          rm -rf live && mkdir live && cd live
+          BASE=https://kellygarrettmedia.com
+          get() { mkdir -p "$(dirname ".$1")"; curl -sSfL -A "Mozilla/5.0" -o ".$1" "$BASE$1" && echo "got $1" || { rm -f ".$1"; echo "missing $1"; }; }
+          get /index.html
+          get /shop/index.html
+          # every local file the pages point at
+          for p in index.html shop/index.html; do
+            grep -oE '(src|href|srcset|content)="[^"]*"' "$p" | sed -E 's/^[a-z]+="//; s/"$//' | tr ',' '\n' | awk '{print $1}' ; done \
+            | grep -E '^(/|https://kellygarrettmedia\.com/)' | sed -E 's#^https://kellygarrettmedia\.com##; s/[?#].*$//' | sort -u > ../refs.txt
+          cat ../refs.txt
+          while read -r f; do case "$f" in /|/shop/) ;; */) get "${f}index.html" ;; *) get "$f" ;; esac; done < ../refs.txt
+          for f in /favicon.ico /robots.txt /_redirects /_headers /netlify.toml /banner.jpg /headshot.jpg /kelly-garrett-black.png; do [ -f ".$f" ] || get "$f"; done
+          cd ..
+          curl -sSI "$BASE/" > live-headers.txt
+          curl -sSI "$BASE/index.html" >> live-headers.txt
+          find live -type f -exec ls -l {} \; > live-files.txt
+          cat live-files.txt live-headers.txt
+      - name: Commit the copy
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add live refs.txt live-files.txt live-headers.txt
+          git commit -m "Copy of the live kellygarrettmedia.com files" || echo nothing
+          git push
