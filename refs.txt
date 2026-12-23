@@ -1,0 +1,15 @@
+/
+//gc.zgo.at/count.js
+/banner.jpg
+/bow-console-white-1200.jpg
+/bow-console-white-1200.webp
+/bow-console-white-2400.jpg
+/bow-console-white-2400.webp
+/bow-mirror-room-802.jpg
+/bow-mirror-room-802.webp
+/bow-still-life-1200.jpg
+/bow-still-life-1200.webp
+/bow-still-life-2400.jpg
+/bow-still-life-2400.webp
+/kelly-garrett-black.png
+/shop/

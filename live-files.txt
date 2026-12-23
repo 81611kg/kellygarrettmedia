@@ -1,0 +1,15 @@
+-rw-r--r-- 1 runner runner 6459 Dec 23 03:40 live/index.html
+-rw-r--r-- 1 runner runner 63428 Dec 23 03:40 live/bow-mirror-room-802.webp
+-rw-r--r-- 1 runner runner 75581 Dec 23 03:40 live/kelly-garrett-black.png
+-rw-r--r-- 1 runner runner 300319 Dec 23 03:40 live/bow-still-life-2400.jpg
+-rw-r--r-- 1 runner runner 7030 Dec 23 03:40 live/shop/index.html
+-rw-r--r-- 1 runner runner 33510 Dec 23 03:40 live/headshot.jpg
+-rw-r--r-- 1 runner runner 84040 Dec 23 03:40 live/bow-console-white-2400.webp
+-rw-r--r-- 1 runner runner 61956 Dec 23 03:40 live/bow-console-white-1200.jpg
+-rw-r--r-- 1 runner runner 159816 Dec 23 03:40 live/bow-still-life-2400.webp
+-rw-r--r-- 1 runner runner 67052 Dec 23 03:40 live/bow-still-life-1200.webp
+-rw-r--r-- 1 runner runner 115858 Dec 23 03:40 live/bow-mirror-room-802.jpg
+-rw-r--r-- 1 runner runner 108034 Dec 23 03:40 live/bow-still-life-1200.jpg
+-rw-r--r-- 1 runner runner 180810 Dec 23 03:40 live/bow-console-white-2400.jpg
+-rw-r--r-- 1 runner runner 31286 Dec 23 03:40 live/bow-console-white-1200.webp
+-rw-r--r-- 1 runner runner 84349 Dec 23 03:40 live/banner.jpg

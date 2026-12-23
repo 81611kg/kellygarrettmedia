@@ -1,0 +1,28 @@
+HTTP/2 200 
+accept-ranges: bytes
+age: 0
+cache-control: public,max-age=0,must-revalidate
+cache-status: "Netlify Edge"; fwd=miss; fwd-status=200; stored
+content-type: text/html; charset=UTF-8
+date: Wed, 23 Dec 2026 03:40:36 GMT
+etag: "ba06ec163d35051f85e0b430a95f025f-ssl"
+server: Netlify
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding
+x-nf-request-id: 01MAGFS3T86GYFQPRDF5VP838R
+content-length: 6459
+
+HTTP/2 200 
+accept-ranges: bytes
+age: 0
+cache-control: public,max-age=0,must-revalidate
+cache-status: "Netlify Edge"; fwd=miss; fwd-status=200; stored
+content-type: text/html; charset=UTF-8
+date: Wed, 23 Dec 2026 03:40:36 GMT
+etag: "ba06ec163d35051f85e0b430a95f025f-ssl"
+server: Netlify
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding
+x-nf-request-id: 01MAGFS3XCJ0H69WTQEMG1QB0M
+content-length: 6459
+
