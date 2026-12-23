@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelly Garrett</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kelly Garrett" />
+  <meta property="og:url" content="https://kellygarrettmedia.com/" />
+  <meta property="og:image" content="https://kellygarrettmedia.com/banner.jpg?v=2" />
+  <meta property="og:image:alt" content="Shop. Kelly Garrett" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kelly Garrett" />
+  <meta name="twitter:image" content="https://kellygarrettmedia.com/banner.jpg?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    body{background:#e6f7fe;font-family:'Montserrat',sans-serif;color:#000}
+    .logo-section{display:flex;justify-content:center;padding:56px 20px 0}
+    .logo-wrap{width:90vw;max-width:900px}
+    .logo-wrap img{width:100%;height:auto;display:block}
+    .tagline{font-family:'Fjalla One',sans-serif;color:#8B1A10;text-align:center;font-size:clamp(12px,2vw,24px);letter-spacing:.055em;line-height:1;padding:0 20px 0;margin-top:-8px}
+    .products{max-width:1200px;margin:16px auto 80px;padding:0 28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:48px 32px}
+    .product-card{display:flex;flex-direction:column}
+    .product-thumb{width:100%;aspect-ratio:1;background:#141414;border:1px solid #1e1e1e;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .product-thumb img{width:100%;height:100%;object-fit:cover}
+    .product-thumb-empty{color:#282828;font-size:9px;letter-spacing:0.4em;text-transform:uppercase}
+    .product-meta{padding:16px 0 0}
+    .product-title{font-size:12px;font-weight:300;letter-spacing:0.08em;line-height:1.6;color:#ccc;margin-bottom:6px;text-transform:lowercase}
+    .product-price{font-size:12px;font-weight:200;color:#555;letter-spacing:0.06em;margin-bottom:14px}
+    .product-buy{display:inline-block;font-size:9px;font-weight:300;letter-spacing:0.4em;text-transform:uppercase;color:#fff;text-decoration:none;border-bottom:1px solid #2a2a2a;padding-bottom:3px;transition:border-color .25s}
+    .product-buy:hover{border-color:#888}
+    .no-products{grid-column:1/-1;text-align:center;color:#2a2a2a;font-size:10px;letter-spacing:0.35em;text-transform:uppercase;padding:80px 0}
+
+    /* corner watermark - decorative only, never clickable */
+    .watermark{position:fixed;top:70px;right:20px;width:260px;max-width:38vw;opacity:.18;pointer-events:none;user-select:none;-webkit-user-select:none;z-index:50}
+    @media (max-width:700px){.watermark{width:168px;top:30px;right:12px;opacity:.15}}
+  
+.headshot{display:block;width:140px;height:140px;border-radius:50%;object-fit:cover;box-shadow:0 2px 10px rgba(0,0,0,.4);margin:32px auto 0}@media (max-width:700px){.headshot{width:110px;height:110px}}
+
+
+
+.neon-sign{display:flex;justify-content:center;align-items:center;padding:60px 20px 80px;width:100%;grid-column:1/-1}
+.neon-text{font-family:'Neonderthaw',cursive;font-size:clamp(40px,7vw,100px);color:transparent;-webkit-text-stroke:1.5px #00d4ff;filter:drop-shadow(0 0 8px rgba(0,212,255,0.7)) drop-shadow(0 0 20px rgba(0,180,255,0.35));white-space:nowrap;text-align:center;animation:neon-flicker 4s infinite alternate;letter-spacing:0.04em}
+@keyframes neon-flicker{0%,19%,21%,23%,52%,54%,100%{filter:drop-shadow(0 0 8px rgba(0,212,255,0.7)) drop-shadow(0 0 20px rgba(0,180,255,0.35))}20%,53%{filter:none;-webkit-text-stroke-color:rgba(0,180,255,0.3)}}
+  20%,24%,55%{text-shadow:none;color:#e8a0b0}
+}.neon-bar{background:rgba(255,255,255,0.025);border:1px solid rgba(255,255,255,0.05);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);padding:36px 72px;border-radius:2px;text-align:center}
+
+      .hero{width:100%;max-width:1600px;margin:0 auto;position:relative}
+    .hero-name{position:relative;z-index:2;width:58%;max-width:760px;margin:0 auto -9%;padding-top:max(28px,3vw);line-height:0}
+    .hero-name img{width:100%;height:auto;display:block}
+    .hero-photo{display:block;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 8%,#000 93%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 8%,#000 93%,transparent 100%)}
+    .hero-photo img{width:100%;height:auto;display:block}
+    @media (min-width:1601px){.hero-photo img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%)}}
+    @media (max-width:700px){.hero-name{width:72%;margin-bottom:-6%}}
+      .hero-photo-wrap{position:relative}
+    .shop-link{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);z-index:3;font-family:'Bagel Fat One',system-ui,sans-serif;font-weight:400;font-size:68px;line-height:1;color:#000;text-decoration:none;white-space:nowrap}
+    .shop-link:hover{opacity:.8}
+    @media (max-width:700px){.shop-link{font-size:44px}}
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Yesteryear&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Neonderthaw&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="hero">
+    <h1 class="hero-name"><img src="/kelly-garrett-black.png" width="1166" height="461" alt="Kelly Garrett" /></h1>
+    <div class="hero-photo-wrap">
+    <picture class="hero-photo">
+      <source type="image/webp" srcset="/bow-still-life-1200.webp 1200w, /bow-still-life-2400.webp 2400w" sizes="(max-width:1600px) 100vw, 1600px" />
+      <img src="/bow-still-life-1200.jpg" srcset="/bow-still-life-1200.jpg 1200w, /bow-still-life-2400.jpg 2400w" sizes="(max-width:1600px) 100vw, 1600px" width="2400" height="1600" alt="Pink gift bow between a vintage fawn figurine and a ceramic bulldog figurine" fetchpriority="high" />
+    </picture>
+    <a class="shop-link" href="/shop/">Shop</a>
+    </div>
+  </main>
+  
+
+<script data-goatcounter="https://81611kg.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
