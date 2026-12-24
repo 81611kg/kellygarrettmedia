@@ -30,6 +30,12 @@
     .price-note{font-size:12px;color:#555}
     .buy{display:inline-block;margin-top:16px;padding:9px 40px;border:1.5px solid #000;border-radius:999px;background:#000;color:#f7f5f3;font-family:'Mali',system-ui,sans-serif;font-size:16px;line-height:1.3;text-decoration:none;transition:background .2s,color .2s}
     .buy:hover,.buy:focus-visible{background:transparent;color:#000}
+    .sizes{display:flex;justify-content:center;align-items:flex-start;gap:56px;margin-top:24px}
+    .size{display:flex;flex-direction:column;align-items:center;min-width:200px}
+    .size-name{font-size:16px;line-height:1.4}
+    .size-ed{font-size:14px;line-height:1.5}
+    .size .price{margin:10px 0 2px}
+    @media (max-width:700px){.sizes{flex-direction:column;align-items:center;gap:32px}}
     .sig-logo{display:block;width:min(560px,86vw);height:auto;margin:32px auto 0}
     .room-thumb{position:relative;display:block;width:96px;padding:0;border:0;background:none;cursor:zoom-in}
     .room-thumb>picture img{display:block;width:100%;height:auto;opacity:.5;filter:grayscale(.7);box-shadow:0 1px 6px rgba(0,0,0,.12);transition:opacity .25s,filter .25s}
@@ -61,16 +67,26 @@
     <div class="buy-box">
       <ul class="edition">
         <li>Archival pigment print</li>
-        <li>32 x 48 inches</li>
-        <li>Edition of 20 (2 artist proofs)</li>
         <li>Hand signed and numbered</li>
         <li>Certificate of authenticity included</li>
         <li>Unframed, ships rolled in a tube</li>
         <li>Free shipping in the US</li>
       </ul>
-      <p class="price">$850</p>
-      <p class="price-note">The price steps up as the edition sells</p>
-      <a class="buy" href="https://jxkjvv-hv.myshopify.com/buy/68646512099582:1">Buy</a>
+      <div class="sizes">
+        <div class="size">
+          <p class="size-name">32 x 48 inches</p>
+          <p class="size-ed">Edition of 20 (2 artist proofs)</p>
+          <p class="price">$850</p>
+          <p class="price-note">The price steps up as the edition sells</p>
+          <a class="buy" href="https://jxkjvv-hv.myshopify.com/buy/68646512099582:1" aria-label="Buy the 32 x 48 inch print">Buy</a>
+        </div>
+        <div class="size">
+          <p class="size-name">12 x 18 inches</p>
+          <p class="size-ed">Edition of 100</p>
+          <p class="price">$150</p>
+          <a class="buy" href="https://jxkjvv-hv.myshopify.com/buy/68674253717758:1" aria-label="Buy the 12 x 18 inch print">Buy</a>
+        </div>
+      </div>
       <img class="sig-logo" src="/kelly-garrett-black.png" width="1166" height="461" alt="Kelly Garrett" loading="lazy" />
     </div>
     <button type="button" class="room-thumb" id="room-thumb" aria-haspopup="dialog" aria-label="See Still life 1 in a styled room, larger">
