@@ -56,8 +56,8 @@
       .hero-photo-wrap{position:relative}
     .shop-link{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);z-index:3;font-family:'Bagel Fat One',system-ui,sans-serif;font-weight:400;font-size:68px;line-height:1;color:#000;text-decoration:none;white-space:nowrap}
     .shop-link:hover{opacity:.8}
-    .shop-link{padding:.12em .38em .2em;border:1.5px solid rgba(64,170,255,.75);border-radius:14px;box-shadow:0 0 4px rgba(64,170,255,.55),0 0 12px rgba(40,140,255,.35),0 0 26px rgba(40,140,255,.2),inset 0 0 6px rgba(64,170,255,.3);animation:neon-flicker 6s infinite}
-    @keyframes neon-flicker{0%,18%,22%,25%,53%,57%,100%{border-color:rgba(64,170,255,.75);box-shadow:0 0 4px rgba(64,170,255,.55),0 0 12px rgba(40,140,255,.35),0 0 26px rgba(40,140,255,.2),inset 0 0 6px rgba(64,170,255,.3)}20%,24%,55%{border-color:rgba(64,170,255,.35);box-shadow:0 0 2px rgba(64,170,255,.25),0 0 6px rgba(40,140,255,.12),inset 0 0 3px rgba(64,170,255,.12)}}
+    .shop-link{-webkit-text-stroke:1.2px rgba(64,170,255,.85);text-shadow:0 0 3px rgba(64,170,255,.7),0 0 9px rgba(40,140,255,.45),0 0 20px rgba(40,140,255,.25);animation:neon-flicker 6s infinite}
+    @keyframes neon-flicker{0%,18%,22%,25%,53%,57%,100%{-webkit-text-stroke-color:rgba(64,170,255,.85);text-shadow:0 0 3px rgba(64,170,255,.7),0 0 9px rgba(40,140,255,.45),0 0 20px rgba(40,140,255,.25)}20%,24%,55%{-webkit-text-stroke-color:rgba(64,170,255,.4);text-shadow:0 0 2px rgba(64,170,255,.3),0 0 5px rgba(40,140,255,.15)}}
     @media (prefers-reduced-motion:reduce){.shop-link{animation:none}}
     @media (max-width:700px){.shop-link{font-size:44px}}
   </style>
