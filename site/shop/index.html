@@ -31,14 +31,14 @@
     .buy{display:inline-block;margin-top:16px;padding:9px 40px;border:1.5px solid #000;border-radius:999px;background:#000;color:#f7f5f3;font-family:'Mali',system-ui,sans-serif;font-size:16px;line-height:1.3;text-decoration:none;transition:background .2s,color .2s}
     .buy:hover,.buy:focus-visible{background:transparent;color:#000}
     .sizes{display:flex;justify-content:center;align-items:stretch;gap:56px;margin-top:24px}
-    .size{display:flex;flex-direction:column;align-items:center;min-width:200px}
+    .size{display:flex;flex-direction:column;align-items:center;flex:0 1 220px;min-width:0}
     .size-name{font-size:16px;line-height:1.4}
     .size-ed{font-size:14px;line-height:1.5}
     .left{font-size:14px;line-height:1.5;color:#d00000}
     .size .price{margin:10px 0 2px}
     .size p:last-of-type{margin-bottom:16px}
     .size .buy{margin-top:auto}
-    @media (max-width:700px){.sizes{flex-direction:column;align-items:center;gap:32px}}
+    @media (max-width:700px){.sizes{gap:20px}.size-ed{font-size:13px}.size .buy{padding:9px 28px}}
     .prints+.prints{margin-top:72px}
     .inquire{font-size:18px;margin:16px 0 2px}
     .inspect{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
