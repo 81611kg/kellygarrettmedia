@@ -52,10 +52,6 @@
     .art-view .room-close{position:fixed;top:12px;right:12px;z-index:2}
     .art-hint{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);font-family:'Bpmf Huninn',system-ui,sans-serif;font-size:12px;color:#ccc;pointer-events:none}
     .art-view.zoomed .art-hint{display:none}
-    .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:16px}
-    .actions .buy{margin-top:0}
-    .buy-alt{background:transparent;color:#000}
-    .buy-alt:hover,.buy-alt:focus-visible{background:#000;color:#f7f5f3}
     .sig-logo{display:block;width:min(560px,86vw);height:auto;margin:32px auto 0}
     .room-thumb{position:relative;display:block;width:96px;padding:0;border:0;background:none;cursor:zoom-in}
     .room-thumb>picture img{display:block;width:100%;height:auto;opacity:.5;filter:grayscale(.7);box-shadow:0 1px 6px rgba(0,0,0,.12);transition:opacity .25s,filter .25s}
@@ -139,10 +135,7 @@
       </ul>
       <p class="size-ed" style="margin-top:24px">Edition of 5</p>
       <p class="inquire">$2,000</p>
-      <div class="actions">
-        <a class="buy" href="https://jxkjvv-hv.myshopify.com/buy/68755931791614:1" aria-label="Buy Still life 2">Buy</a>
-        <a class="buy buy-alt" id="inquire-2" href="#still-life-2" aria-label="Email Kelly about Still life 2">Inquire</a>
-      </div>
+      <a class="buy" href="https://jxkjvv-hv.myshopify.com/buy/68755931791614:1" aria-label="Buy Still life 2">Buy</a>
       <img class="sig-logo" src="/kelly-garrett-black.png" width="1166" height="461" alt="Kelly Garrett" loading="lazy" />
     </div>
     <button type="button" class="room-thumb" id="room-thumb-2" aria-haspopup="dialog" aria-label="See Still life 2 in a styled room, larger">
@@ -160,7 +153,6 @@
     </dialog>
   </section>
   <script>
-    (function(){var a=document.getElementById('inquire-2');if(!a)return;var u='81611kg',h='gmail.com';a.href='mailto:'+u+'@'+h+'?subject='+encodeURIComponent('Still life 2 inquiry');})();
     (function(){var b=document.getElementById('inspect-2'),d=document.getElementById('art-view-2');if(!b||!d||!d.showModal)return;var img=d.querySelector('img'),sc=d.querySelector('.art-scroll');b.addEventListener('click',function(){d.classList.remove('zoomed');d.showModal()});img.addEventListener('click',function(e){e.stopPropagation();var r=img.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;d.classList.toggle('zoomed');if(d.classList.contains('zoomed')){sc.scrollLeft=fx*img.offsetWidth-sc.clientWidth/2;sc.scrollTop=fy*img.offsetHeight-sc.clientHeight/2}});d.addEventListener('click',function(){d.close()});d.addEventListener('close',function(){d.classList.remove('zoomed')});})();
     [['room-thumb','room-view'],['room-thumb-2','room-view-2']].forEach(function(p){var t=document.getElementById(p[0]),d=document.getElementById(p[1]);if(!t||!d||!d.showModal)return;t.addEventListener('click',function(){d.showModal()});d.addEventListener('click',function(){d.close()});});
   </script>
